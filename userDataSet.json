@@ -1,0 +1,1238 @@
+[
+  {
+    "id": 1,
+    "age": 34,
+    "select_main_category": "growth",
+    "given_answers": [
+      7,
+      "No, clear about direction",
+      7,
+      "Yes, feeling pressured",
+      4
+    ],
+    "user_actual_emotion": "motivated"
+  },
+  {
+    "id": 2,
+    "age": 50,
+    "select_main_category": "strength",
+    "given_answers": [
+      1,
+      "Yes, but feeling stronger",
+      4,
+      "No, I feel confident",
+      9
+    ],
+    "user_actual_emotion": "self-doubt"
+  },
+  {
+    "id": 3,
+    "age": 30,
+    "select_main_category": "growth",
+    "given_answers": [
+      1,
+      "Yes, I'm lost",
+      7,
+      "A little hesitant",
+      3
+    ],
+    "user_actual_emotion": "low motivation"
+  },
+  {
+    "id": 4,
+    "age": 55,
+    "select_main_category": "love",
+    "given_answers": [
+      9,
+      "Yes, I feel sad",
+      10
+    ],
+    "user_actual_emotion": "very connected"
+  },
+  {
+    "id": 5,
+    "age": 33,
+    "select_main_category": "growth",
+    "given_answers": [
+      5,
+      "No, clear about direction",
+      9,
+      "A little hesitant",
+      5
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 6,
+    "age": 53,
+    "select_main_category": "growth",
+    "given_answers": [
+      10,
+      "Yes, unsure",
+      7,
+      "No, I can handle tasks",
+      9
+    ],
+    "user_actual_emotion": "extremely motivated"
+  },
+  {
+    "id": 7,
+    "age": 50,
+    "select_main_category": "peace",
+    "given_answers": [
+      2,
+      "I keep worrying",
+      "Yes, I can't calm down",
+      "Yes, too much on my mind",
+      9
+    ],
+    "user_actual_emotion": "anxious"
+  },
+  {
+    "id": 8,
+    "age": 23,
+    "select_main_category": "growth",
+    "given_answers": [
+      10,
+      "A little uncertain",
+      7,
+      "A little hesitant",
+      7
+    ],
+    "user_actual_emotion": "mild uncertainty"
+  },
+  {
+    "id": 9,
+    "age": 40,
+    "select_main_category": "strength",
+    "given_answers": [
+      2,
+      "Yes, but feeling stronger",
+      10,
+      "No, I feel confident",
+      9
+    ],
+    "user_actual_emotion": "self-doubt"
+  },
+  {
+    "id": 10,
+    "age": 57,
+    "select_main_category": "growth",
+    "given_answers": [
+      6,
+      "Yes, I'm lost",
+      5,
+      "Yes, I'm scared to fail",
+      9
+    ],
+    "user_actual_emotion": "moderately motivated"
+  },
+  {
+    "id": 11,
+    "age": 56,
+    "select_main_category": "love",
+    "given_answers": [
+      2,
+      "Yes, it still hurts",
+      9
+    ],
+    "user_actual_emotion": "feeling lonely"
+  },
+  {
+    "id": 12,
+    "age": 58,
+    "select_main_category": "love",
+    "given_answers": [
+      1,
+      "Yes, it still hurts",
+      10
+    ],
+    "user_actual_emotion": "feeling lonely"
+  },
+  {
+    "id": 13,
+    "age": 49,
+    "select_main_category": "growth",
+    "given_answers": [
+      3,
+      "No, clear about direction",
+      4,
+      "Yes, feeling pressured",
+      6
+    ],
+    "user_actual_emotion": "low motivation"
+  },
+  {
+    "id": 14,
+    "age": 21,
+    "select_main_category": "peace",
+    "given_answers": [
+      9,
+      "Somewhat focused but distracted",
+      "Yes, very",
+      "Yes, totally drained",
+      4
+    ],
+    "user_actual_emotion": "mildly stressed"
+  },
+  {
+    "id": 15,
+    "age": 22,
+    "select_main_category": "strength",
+    "given_answers": [
+      10,
+      "No, fully recovered",
+      4,
+      "A little, but manageable",
+      1
+    ],
+    "user_actual_emotion": "extremely confident"
+  },
+  {
+    "id": 16,
+    "age": 56,
+    "select_main_category": "growth",
+    "given_answers": [
+      8,
+      "Yes, unsure",
+      3,
+      "No, I can handle tasks",
+      2
+    ],
+    "user_actual_emotion": "high motivation"
+  },
+  {
+    "id": 17,
+    "age": 56,
+    "select_main_category": "love",
+    "given_answers": [
+      7,
+      "Yes, I feel sad",
+      6
+    ],
+    "user_actual_emotion": "emotionally close"
+  },
+  {
+    "id": 18,
+    "age": 28,
+    "select_main_category": "peace",
+    "given_answers": [
+      10,
+      "My mind feels cluttered",
+      "A little, but manageable",
+      "Yes, totally drained",
+      7
+    ],
+    "user_actual_emotion": "extremely anxious"
+  },
+  {
+    "id": 19,
+    "age": 53,
+    "select_main_category": "peace",
+    "given_answers": [
+      7,
+      "My thoughts are calm",
+      "No, I'm relaxed",
+      "No, I feel energetic",
+      3
+    ],
+    "user_actual_emotion": "peaceful"
+  },
+  {
+    "id": 20,
+    "age": 54,
+    "select_main_category": "strength",
+    "given_answers": [
+      7,
+      "Yes, still recovering",
+      4,
+      "Yes, I\u2019m uncertain about myself",
+      9
+    ],
+    "user_actual_emotion": "confident"
+  },
+  {
+    "id": 21,
+    "age": 19,
+    "select_main_category": "peace",
+    "given_answers": [
+      7,
+      "My thoughts are calm",
+      "No, I'm relaxed",
+      "Yes, totally drained",
+      4
+    ],
+    "user_actual_emotion": "peaceful"
+  },
+  {
+    "id": 22,
+    "age": 51,
+    "select_main_category": "love",
+    "given_answers": [
+      2,
+      "Yes, it still hurts",
+      7
+    ],
+    "user_actual_emotion": "feeling lonely"
+  },
+  {
+    "id": 23,
+    "age": 56,
+    "select_main_category": "peace",
+    "given_answers": [
+      4,
+      "I keep worrying",
+      "No, I'm relaxed",
+      "No, I feel energetic",
+      6
+    ],
+    "user_actual_emotion": "peaceful"
+  },
+  {
+    "id": 24,
+    "age": 60,
+    "select_main_category": "peace",
+    "given_answers": [
+      8,
+      "My mind feels cluttered",
+      "Yes, I can't calm down",
+      "Yes, too much on my mind",
+      7
+    ],
+    "user_actual_emotion": "overwhelmed"
+  },
+  {
+    "id": 25,
+    "age": 28,
+    "select_main_category": "peace",
+    "given_answers": [
+      7,
+      "My thoughts are calm",
+      "Yes, I can't calm down",
+      "Yes, totally drained",
+      8
+    ],
+    "user_actual_emotion": "tense"
+  },
+  {
+    "id": 26,
+    "age": 44,
+    "select_main_category": "growth",
+    "given_answers": [
+      10,
+      "No, clear about direction",
+      4,
+      "A little hesitant",
+      10
+    ],
+    "user_actual_emotion": "extremely motivated"
+  },
+  {
+    "id": 27,
+    "age": 42,
+    "select_main_category": "growth",
+    "given_answers": [
+      1,
+      "No, clear about direction",
+      1,
+      "No, I can handle tasks",
+      7
+    ],
+    "user_actual_emotion": "confident"
+  },
+  {
+    "id": 28,
+    "age": 51,
+    "select_main_category": "love",
+    "given_answers": [
+      10,
+      "Yes, I feel sad",
+      1
+    ],
+    "user_actual_emotion": "fully connected"
+  },
+  {
+    "id": 29,
+    "age": 19,
+    "select_main_category": "love",
+    "given_answers": [
+      5,
+      "Yes, it still hurts",
+      6
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 30,
+    "age": 40,
+    "select_main_category": "growth",
+    "given_answers": [
+      10,
+      "Yes, I'm lost",
+      6,
+      "A little hesitant",
+      2
+    ],
+    "user_actual_emotion": "extremely motivated"
+  },
+  {
+    "id": 31,
+    "age": 58,
+    "select_main_category": "strength",
+    "given_answers": [
+      3,
+      "Yes, still recovering",
+      4,
+      "A little, but manageable",
+      4
+    ],
+    "user_actual_emotion": "self-doubt"
+  },
+  {
+    "id": 32,
+    "age": 60,
+    "select_main_category": "peace",
+    "given_answers": [
+      8,
+      "I can't focus",
+      "No, I'm relaxed",
+      "A bit tired but okay",
+      6
+    ],
+    "user_actual_emotion": "very tense"
+  },
+  {
+    "id": 33,
+    "age": 20,
+    "select_main_category": "love",
+    "given_answers": [
+      6,
+      "Yes, it still hurts",
+      1
+    ],
+    "user_actual_emotion": "connected"
+  },
+  {
+    "id": 34,
+    "age": 23,
+    "select_main_category": "peace",
+    "given_answers": [
+      4,
+      "I keep worrying",
+      "A little, but manageable",
+      "Yes, totally drained",
+      8
+    ],
+    "user_actual_emotion": "mildly stressed"
+  },
+  {
+    "id": 35,
+    "age": 36,
+    "select_main_category": "peace",
+    "given_answers": [
+      2,
+      "My mind feels cluttered",
+      "A little, but manageable",
+      "A bit tired but okay",
+      2
+    ],
+    "user_actual_emotion": "mildly stressed"
+  },
+  {
+    "id": 36,
+    "age": 25,
+    "select_main_category": "growth",
+    "given_answers": [
+      9,
+      "Yes, I'm lost",
+      8,
+      "Yes, feeling pressured",
+      4
+    ],
+    "user_actual_emotion": "very motivated"
+  },
+  {
+    "id": 37,
+    "age": 60,
+    "select_main_category": "love",
+    "given_answers": [
+      8,
+      "Yes, I feel sad",
+      5
+    ],
+    "user_actual_emotion": "emotionally bonded"
+  },
+  {
+    "id": 38,
+    "age": 41,
+    "select_main_category": "growth",
+    "given_answers": [
+      9,
+      "Yes, I'm lost",
+      4,
+      "No, I can handle tasks",
+      1
+    ],
+    "user_actual_emotion": "very motivated"
+  },
+  {
+    "id": 39,
+    "age": 18,
+    "select_main_category": "strength",
+    "given_answers": [
+      4,
+      "No, fully recovered",
+      10,
+      "Yes, they are",
+      7
+    ],
+    "user_actual_emotion": "self-doubt"
+  },
+  {
+    "id": 40,
+    "age": 32,
+    "select_main_category": "love",
+    "given_answers": [
+      5,
+      "Yes, it still hurts",
+      5
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 41,
+    "age": 58,
+    "select_main_category": "growth",
+    "given_answers": [
+      9,
+      "No, clear about direction",
+      8,
+      "A little hesitant",
+      9
+    ],
+    "user_actual_emotion": "very motivated"
+  },
+  {
+    "id": 42,
+    "age": 47,
+    "select_main_category": "strength",
+    "given_answers": [
+      6,
+      "Yes, still recovering",
+      7,
+      "Yes, they are",
+      2
+    ],
+    "user_actual_emotion": "need courage"
+  },
+  {
+    "id": 43,
+    "age": 40,
+    "select_main_category": "love",
+    "given_answers": [
+      7,
+      "No, I'm okay",
+      3
+    ],
+    "user_actual_emotion": "emotionally close"
+  },
+  {
+    "id": 44,
+    "age": 35,
+    "select_main_category": "strength",
+    "given_answers": [
+      9,
+      "Yes, but feeling stronger",
+      4,
+      "Yes, they are",
+      10
+    ],
+    "user_actual_emotion": "very strong"
+  },
+  {
+    "id": 45,
+    "age": 50,
+    "select_main_category": "strength",
+    "given_answers": [
+      10,
+      "Yes, but feeling stronger",
+      3,
+      "A little, but manageable",
+      2
+    ],
+    "user_actual_emotion": "extremely confident"
+  },
+  {
+    "id": 46,
+    "age": 21,
+    "select_main_category": "growth",
+    "given_answers": [
+      6,
+      "Yes, I'm lost",
+      3,
+      "No, I can handle tasks",
+      8
+    ],
+    "user_actual_emotion": "moderately motivated"
+  },
+  {
+    "id": 47,
+    "age": 52,
+    "select_main_category": "strength",
+    "given_answers": [
+      8,
+      "No, fully recovered",
+      7,
+      "Yes, I\u2019m uncertain about myself",
+      10
+    ],
+    "user_actual_emotion": "strong"
+  },
+  {
+    "id": 48,
+    "age": 48,
+    "select_main_category": "peace",
+    "given_answers": [
+      9,
+      "My mind feels cluttered",
+      "Yes, I can't calm down",
+      "Yes, totally drained",
+      1
+    ],
+    "user_actual_emotion": "overwhelmed"
+  },
+  {
+    "id": 49,
+    "age": 46,
+    "select_main_category": "strength",
+    "given_answers": [
+      3,
+      "Yes, still recovering",
+      7,
+      "No, I feel confident",
+      6
+    ],
+    "user_actual_emotion": "strong"
+  },
+  {
+    "id": 50,
+    "age": 24,
+    "select_main_category": "love",
+    "given_answers": [
+      5,
+      "Yes, I feel sad",
+      4
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 51,
+    "age": 32,
+    "select_main_category": "peace",
+    "given_answers": [
+      10,
+      "I can't focus",
+      "A little, but manageable",
+      "A bit tired but okay",
+      7
+    ],
+    "user_actual_emotion": "mildly stressed"
+  },
+  {
+    "id": 52,
+    "age": 33,
+    "select_main_category": "love",
+    "given_answers": [
+      5,
+      "Yes, I feel sad",
+      6
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 53,
+    "age": 35,
+    "select_main_category": "peace",
+    "given_answers": [
+      1,
+      "Somewhat focused but distracted",
+      "Yes, very",
+      "Yes, totally drained",
+      6
+    ],
+    "user_actual_emotion": "stressed"
+  },
+  {
+    "id": 54,
+    "age": 44,
+    "select_main_category": "love",
+    "given_answers": [
+      6,
+      "Yes, it still hurts",
+      2
+    ],
+    "user_actual_emotion": "connected"
+  },
+  {
+    "id": 55,
+    "age": 57,
+    "select_main_category": "strength",
+    "given_answers": [
+      4,
+      "Yes, but feeling stronger",
+      3,
+      "A little, but manageable",
+      7
+    ],
+    "user_actual_emotion": "self-doubt"
+  },
+  {
+    "id": 56,
+    "age": 47,
+    "select_main_category": "love",
+    "given_answers": [
+      1,
+      "Yes, it still hurts",
+      7
+    ],
+    "user_actual_emotion": "feeling lonely"
+  },
+  {
+    "id": 57,
+    "age": 47,
+    "select_main_category": "growth",
+    "given_answers": [
+      1,
+      "Yes, I'm lost",
+      7,
+      "Yes, feeling pressured",
+      2
+    ],
+    "user_actual_emotion": "low motivation"
+  },
+  {
+    "id": 58,
+    "age": 47,
+    "select_main_category": "growth",
+    "given_answers": [
+      9,
+      "A little uncertain",
+      6,
+      "Yes, I'm scared to fail",
+      8
+    ],
+    "user_actual_emotion": "very motivated"
+  },
+  {
+    "id": 59,
+    "age": 28,
+    "select_main_category": "peace",
+    "given_answers": [
+      8,
+      "I keep worrying",
+      "Yes, very",
+      "Yes, too much on my mind",
+      1
+    ],
+    "user_actual_emotion": "very tense"
+  },
+  {
+    "id": 60,
+    "age": 28,
+    "select_main_category": "strength",
+    "given_answers": [
+      8,
+      "No, fully recovered",
+      2,
+      "Yes, they are",
+      6
+    ],
+    "user_actual_emotion": "strong"
+  },
+  {
+    "id": 61,
+    "age": 48,
+    "select_main_category": "peace",
+    "given_answers": [
+      4,
+      "I can't focus",
+      "No, I'm relaxed",
+      "Yes, too much on my mind",
+      5
+    ],
+    "user_actual_emotion": "mildly stressed"
+  },
+  {
+    "id": 62,
+    "age": 30,
+    "select_main_category": "love",
+    "given_answers": [
+      6,
+      "No, I'm okay",
+      2
+    ],
+    "user_actual_emotion": "connected"
+  },
+  {
+    "id": 63,
+    "age": 22,
+    "select_main_category": "peace",
+    "given_answers": [
+      6,
+      "My mind feels cluttered",
+      "A little, but manageable",
+      "Yes, too much on my mind",
+      8
+    ],
+    "user_actual_emotion": "overwhelmed"
+  },
+  {
+    "id": 64,
+    "age": 33,
+    "select_main_category": "love",
+    "given_answers": [
+      8,
+      "Yes, I feel sad",
+      7
+    ],
+    "user_actual_emotion": "emotionally bonded"
+  },
+  {
+    "id": 65,
+    "age": 34,
+    "select_main_category": "love",
+    "given_answers": [
+      2,
+      "Yes, it still hurts",
+      5
+    ],
+    "user_actual_emotion": "feeling lonely"
+  },
+  {
+    "id": 66,
+    "age": 47,
+    "select_main_category": "growth",
+    "given_answers": [
+      1,
+      "Yes, I'm lost",
+      2,
+      "Yes, I'm scared to fail",
+      9
+    ],
+    "user_actual_emotion": "low motivation"
+  },
+  {
+    "id": 67,
+    "age": 19,
+    "select_main_category": "growth",
+    "given_answers": [
+      7,
+      "Yes, I'm lost",
+      10,
+      "No, I can handle tasks",
+      10
+    ],
+    "user_actual_emotion": "motivated"
+  },
+  {
+    "id": 68,
+    "age": 51,
+    "select_main_category": "love",
+    "given_answers": [
+      6,
+      "Yes, it still hurts",
+      7
+    ],
+    "user_actual_emotion": "connected"
+  },
+  {
+    "id": 69,
+    "age": 36,
+    "select_main_category": "peace",
+    "given_answers": [
+      2,
+      "My mind feels cluttered",
+      "Yes, very",
+      "Yes, totally drained",
+      3
+    ],
+    "user_actual_emotion": "needs calmness"
+  },
+  {
+    "id": 70,
+    "age": 46,
+    "select_main_category": "love",
+    "given_answers": [
+      6,
+      "Yes, it still hurts",
+      4
+    ],
+    "user_actual_emotion": "connected"
+  },
+  {
+    "id": 71,
+    "age": 33,
+    "select_main_category": "peace",
+    "given_answers": [
+      4,
+      "Somewhat focused but distracted",
+      "Yes, I need quiet",
+      "Yes, too much on my mind",
+      6
+    ],
+    "user_actual_emotion": "mildly stressed"
+  },
+  {
+    "id": 72,
+    "age": 50,
+    "select_main_category": "love",
+    "given_answers": [
+      5,
+      "Yes, it still hurts",
+      10
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 73,
+    "age": 54,
+    "select_main_category": "growth",
+    "given_answers": [
+      5,
+      "Yes, unsure",
+      1,
+      "Yes, I'm scared to fail",
+      2
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 74,
+    "age": 32,
+    "select_main_category": "strength",
+    "given_answers": [
+      5,
+      "Yes, still recovering",
+      1,
+      "Yes, I\u2019m uncertain about myself",
+      4
+    ],
+    "user_actual_emotion": "need courage"
+  },
+  {
+    "id": 75,
+    "age": 27,
+    "select_main_category": "love",
+    "given_answers": [
+      6,
+      "No, I'm okay",
+      1
+    ],
+    "user_actual_emotion": "connected"
+  },
+  {
+    "id": 76,
+    "age": 30,
+    "select_main_category": "peace",
+    "given_answers": [
+      4,
+      "My mind feels cluttered",
+      "No, I'm relaxed",
+      "Yes, totally drained",
+      1
+    ],
+    "user_actual_emotion": "mildly stressed"
+  },
+  {
+    "id": 77,
+    "age": 27,
+    "select_main_category": "love",
+    "given_answers": [
+      10,
+      "Yes, I feel sad",
+      1
+    ],
+    "user_actual_emotion": "fully connected"
+  },
+  {
+    "id": 78,
+    "age": 24,
+    "select_main_category": "growth",
+    "given_answers": [
+      9,
+      "No, clear about direction",
+      8,
+      "Yes, feeling pressured",
+      3
+    ],
+    "user_actual_emotion": "very motivated"
+  },
+  {
+    "id": 79,
+    "age": 59,
+    "select_main_category": "growth",
+    "given_answers": [
+      10,
+      "A little uncertain",
+      6,
+      "Yes, I'm scared to fail",
+      9
+    ],
+    "user_actual_emotion": "extremely motivated"
+  },
+  {
+    "id": 80,
+    "age": 52,
+    "select_main_category": "love",
+    "given_answers": [
+      8,
+      "Yes, I feel sad",
+      10
+    ],
+    "user_actual_emotion": "emotionally bonded"
+  },
+  {
+    "id": 81,
+    "age": 31,
+    "select_main_category": "peace",
+    "given_answers": [
+      7,
+      "I keep worrying",
+      "A little, but manageable",
+      "Yes, totally drained",
+      2
+    ],
+    "user_actual_emotion": "tense"
+  },
+  {
+    "id": 82,
+    "age": 33,
+    "select_main_category": "strength",
+    "given_answers": [
+      3,
+      "Yes, but feeling stronger",
+      9,
+      "Yes, I\u2019m uncertain about myself",
+      1
+    ],
+    "user_actual_emotion": "self-doubt"
+  },
+  {
+    "id": 83,
+    "age": 53,
+    "select_main_category": "love",
+    "given_answers": [
+      1,
+      "Yes, I feel sad",
+      1
+    ],
+    "user_actual_emotion": "feeling lonely"
+  },
+  {
+    "id": 84,
+    "age": 38,
+    "select_main_category": "peace",
+    "given_answers": [
+      10,
+      "My mind feels cluttered",
+      "A little, but manageable",
+      "Yes, too much on my mind",
+      4
+    ],
+    "user_actual_emotion": "overwhelmed"
+  },
+  {
+    "id": 85,
+    "age": 37,
+    "select_main_category": "love",
+    "given_answers": [
+      8,
+      "Yes, I feel sad",
+      4
+    ],
+    "user_actual_emotion": "emotionally bonded"
+  },
+  {
+    "id": 86,
+    "age": 22,
+    "select_main_category": "growth",
+    "given_answers": [
+      6,
+      "Yes, unsure",
+      10,
+      "Yes, I'm scared to fail",
+      5
+    ],
+    "user_actual_emotion": "moderately motivated"
+  },
+  {
+    "id": 87,
+    "age": 44,
+    "select_main_category": "peace",
+    "given_answers": [
+      1,
+      "My thoughts are calm",
+      "Yes, I need quiet",
+      "Yes, totally drained",
+      8
+    ],
+    "user_actual_emotion": "needs calmness"
+  },
+  {
+    "id": 88,
+    "age": 36,
+    "select_main_category": "peace",
+    "given_answers": [
+      7,
+      "Somewhat focused but distracted",
+      "No, I'm relaxed",
+      "Yes, totally drained",
+      3
+    ],
+    "user_actual_emotion": "tense"
+  },
+  {
+    "id": 89,
+    "age": 18,
+    "select_main_category": "love",
+    "given_answers": [
+      7,
+      "Yes, it still hurts",
+      2
+    ],
+    "user_actual_emotion": "emotionally close"
+  },
+  {
+    "id": 90,
+    "age": 24,
+    "select_main_category": "love",
+    "given_answers": [
+      2,
+      "No, I'm okay",
+      9
+    ],
+    "user_actual_emotion": "feeling lonely"
+  },
+  {
+    "id": 91,
+    "age": 36,
+    "select_main_category": "love",
+    "given_answers": [
+      10,
+      "No, I'm okay",
+      1
+    ],
+    "user_actual_emotion": "fully connected"
+  },
+  {
+    "id": 92,
+    "age": 21,
+    "select_main_category": "peace",
+    "given_answers": [
+      3,
+      "Somewhat focused but distracted",
+      "Yes, very",
+      "Yes, totally drained",
+      3
+    ],
+    "user_actual_emotion": "anxious"
+  },
+  {
+    "id": 93,
+    "age": 57,
+    "select_main_category": "love",
+    "given_answers": [
+      5,
+      "Yes, I feel sad",
+      5
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 94,
+    "age": 57,
+    "select_main_category": "growth",
+    "given_answers": [
+      3,
+      "Yes, unsure",
+      1,
+      "Yes, feeling pressured",
+      4
+    ],
+    "user_actual_emotion": "low motivation"
+  },
+  {
+    "id": 95,
+    "age": 31,
+    "select_main_category": "love",
+    "given_answers": [
+      5,
+      "Yes, I feel sad",
+      1
+    ],
+    "user_actual_emotion": "neutral"
+  },
+  {
+    "id": 96,
+    "age": 39,
+    "select_main_category": "love",
+    "given_answers": [
+      9,
+      "Yes, it still hurts",
+      4
+    ],
+    "user_actual_emotion": "very connected"
+  },
+  {
+    "id": 97,
+    "age": 26,
+    "select_main_category": "peace",
+    "given_answers": [
+      3,
+      "Somewhat focused but distracted",
+      "Yes, very",
+      "Yes, too much on my mind",
+      2
+    ],
+    "user_actual_emotion": "anxious"
+  },
+  {
+    "id": 98,
+    "age": 34,
+    "select_main_category": "strength",
+    "given_answers": [
+      3,
+      "Yes, but feeling stronger",
+      8,
+      "Yes, I\u2019m uncertain about myself",
+      8
+    ],
+    "user_actual_emotion": "self-doubt"
+  },
+  {
+    "id": 99,
+    "age": 23,
+    "select_main_category": "peace",
+    "given_answers": [
+      5,
+      "I keep worrying",
+      "Yes, I need quiet",
+      "Yes, totally drained",
+      6
+    ],
+    "user_actual_emotion": "stressed"
+  },
+  {
+    "id": 100,
+    "age": 42,
+    "select_main_category": "peace",
+    "given_answers": [
+      6,
+      "Somewhat focused but distracted",
+      "Yes, very",
+      "A bit tired but okay",
+      4
+    ],
+    "user_actual_emotion": "mildly stressed"
+  }
+]
